@@ -1,0 +1,68 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <h1>Register</h1>
+    <form action="" class="form">
+        <label for="name">Name:</label>
+        <input type="text" placeholder="Enter your Name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Enter your Email" required>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" minlength="8" required>
+        <br>
+        <button>Register</button>
+        <br>
+        <a href="index.html">Already have an account? Login</a>
+     </form>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Account</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <h1>Register Account</h1>
+    <form class="form">
+        <label for="reg-username">Choose Name:</label>
+        <input type="text" id="reg-username" placeholder="Create Username" required>
+        <br>
+        <label for="reg-password">Choose Password:</label>
+        <input type="password" id="reg-password" minlength="8" required>
+        <br>
+        <button type="button" onclick="handleRegister()">Sign Up</button>
+        <br>
+        <a href="index.html">Already have an account? Login</a>
+    </form>
+
+    <script>
+        function handleRegister() {
+            const usernameInput = document.getElementById('reg-username').value.trim();
+            const passwordInput = document.getElementById('reg-password').value;
+
+            if (usernameInput === "" || passwordInput.length < 8) {
+                alert("Please fill out all fields correctly (Password min 8 characters).");
+                return;
+            }
+
+            // Lock username and password details securely inside local storage memory
+            localStorage.setItem('registeredUser', usernameInput);
+            localStorage.setItem('registeredPass', passwordInput);
+
+            alert("Registration successful! Redirecting to login page...");
+            window.location.href = "index.html"; 
+        }
+    </script>
+</body>
+</html>
