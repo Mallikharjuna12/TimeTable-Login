@@ -1,0 +1,176 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:#fff;
+    min-height:100vh;
+    padding:40px;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+/* Main Layout */
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+/* Cards */
+
+.card{
+    width:450px;
+    background:#1e293b;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.card h2{
+    margin-bottom:25px;
+    color:#60a5fa;
+}
+
+/* Input */
+
+.input-box{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.input-box label{
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.input-box input{
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    font-size:16px;
+    background:#334155;
+    color:white;
+}
+
+.input-box input:focus{
+    border:2px solid #3b82f6;
+}
+
+/* Buttons */
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+button{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button[type="submit"]{
+    background:#2563eb;
+    color:white;
+}
+
+button[type="submit"]:hover{
+    background:#1d4ed8;
+    transform:scale(1.03);
+}
+
+button[type="reset"]{
+    background:#64748b;
+    color:white;
+}
+
+button[type="reset"]:hover{
+    background:#475569;
+    transform:scale(1.03);
+}
+
+/* Result */
+
+#studentName{
+    text-align:center;
+    margin-bottom:25px;
+    color:#facc15;
+}
+
+#result p{
+    background:#334155;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+#grade{
+    font-weight:bold;
+    color:#22c55e;
+}
+
+#passFail{
+    font-weight:bold;
+}
+
+/* Responsive */
+
+@media(max-width:950px){
+
+.container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:100%;
+    max-width:500px;
+}
+
+header h1{
+    font-size:32px;
+}
+
+header p{
+    font-size:16px;
+}
+
+body{
+    padding:20px;
+}
+
+}

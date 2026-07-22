@@ -1,0 +1,135 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+</head>
+<body>
+    <header>
+        <h1>Student Grade Calculator</h1>
+        <p>Enter the marks of 5 subjects to calculate total, average, grade and result.</p>
+    </header>
+    <main>
+        <div id="calculator">
+        <form id="gradeForm">
+            <h3>Student Information</h3>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="subject1">Subject 1:</label>
+            <input type="number" id="subject1" name="subject1" required><br><br>
+
+            <label for="subject2">Subject 2:</label>
+            <input type="number" id="subject2" name="subject2" required><br><br>
+
+            <label for="subject3">Subject 3:</label>
+            <input type="number" id="subject3" name="subject3" required><br><br>
+
+            <label for="subject4">Subject 4:</label>
+            <input type="number" id="subject4" name="subject4" required><br><br>
+
+            <label for="subject5">Subject 5:</label>
+            <input type="number" id="subject5" name="subject5" required><br><br>
+
+            <button type="submit">Calculate</button>
+            <button type="button" id="resetButton">Reset</button>
+        </form>
+            </div>
+            <div id="result">
+                <h3>Result</h3>
+                <p id="total">Total Marks: </p>
+                <p id="average">Average Marks: </p>
+                <p id="grade">Grade: </p>
+                <p id="passFail">Result: </p>
+            </div>
+       
+    </main>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Student Grade Calculator</h1>
+        <p>Enter marks for 5 subjects to calculate Total, Average, Grade and Result.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Left Section -->
+        <section class="card">
+
+            <h2>Student Information</h2>
+
+            <form id="gradeForm">
+
+                <div class="input-box">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" placeholder="Enter Name" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="subject1">Subject 1</label>
+                    <input type="number" id="subject1" min="0" max="100" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="subject2">Subject 2</label>
+                    <input type="number" id="subject2" min="0" max="100" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="subject3">Subject 3</label>
+                    <input type="number" id="subject3" min="0" max="100" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="subject4">Subject 4</label>
+                    <input type="number" id="subject4" min="0" max="100" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="subject5">Subject 5</label>
+                    <input type="number" id="subject5" min="0" max="100" required>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Calculate</button>
+                    <button type="reset">Reset</button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Right Section -->
+        <section class="card">
+
+            <h2>Result</h2>
+
+            <h3 id="studentName">Student Name</h3>
+
+            <p id="total">Total Marks : 0</p>
+
+            <p id="average">Average : 0</p>
+
+            <p id="grade">Grade : -</p>
+
+            <p id="passFail">Result : -</p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
